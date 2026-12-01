@@ -1,1 +1,8 @@
-{}
+{
+  "2": {
+    "app_cdhash": "68139c7de5b3360b321eaf3a96a3a825f44a4c03",
+    "archive_sha256": "eafc86d28d315631d6ca9732b59fd87b21361a9c62651d356858956e544ebb9b",
+    "source_commit": "c029b990c91c0927717b7c911da878e3d42b3d71",
+    "version": "1.0.0"
+  }
+}
