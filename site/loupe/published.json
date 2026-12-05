@@ -34,5 +34,11 @@
     "archive_sha256": "168646756e0e46cdf4d77361d781e6075580aa3daeb9b36a68b06ddc4b4c8c9e",
     "source_commit": "5687c633567783886535bd7c9afae0ed825d9080",
     "version": "1.3.0"
+  },
+  "8": {
+    "app_cdhash": "7cf785130926af1442678d1fc68b4ede7079ed6b",
+    "archive_sha256": "8d7ecb3f1f5438419c675e717e221051755a05b27412ef4abeab1c9fe0e81bd8",
+    "source_commit": "1cdd9f0f8c741b2ca2799de6520b60bff38e91b1",
+    "version": "1.4.0"
   }
 }

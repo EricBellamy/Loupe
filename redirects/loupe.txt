@@ -1,1 +1,1 @@
-/loupe/Loupe.dmg https://github.com/EricBellamy/Loupe/releases/download/loupe-v1.3.0-7/Loupe-1.3.0-7-arm64.dmg 302
+/loupe/Loupe.dmg https://github.com/EricBellamy/Loupe/releases/download/loupe-v1.4.0-8/Loupe-1.4.0-8-arm64.dmg 302
