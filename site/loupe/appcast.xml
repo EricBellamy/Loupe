@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Loupe</title>
         <item>
-            <title>1.4.0</title>
-            <pubDate>Sat, 05 Dec 2026 17:36:24 -0500</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <title>1.5.0</title>
+            <pubDate>Wed, 09 Dec 2026 16:23:53 -0500</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/EricBellamy/Loupe/releases/download/loupe-v1.4.0-8/Loupe-1.4.0-8.zip" length="43853173" type="application/octet-stream" sparkle:edSignature="QQJVlS8we3+k9yH0j7bYIScBbdGpfbj/qLVeXeM28lf4dl+mJYyS5LhLBwL5rgjJIlioKsAh8ZuSSFESjdh0BQ=="></enclosure>
+            <enclosure url="https://github.com/EricBellamy/Loupe/releases/download/loupe-v1.5.0-9/Loupe-1.5.0-9.zip" length="43894550" type="application/octet-stream" sparkle:edSignature="n4am1n1oNqF1gdeA5Hf4MuH0hJqI1Am/L79UU8EAk6D9DWQJ7sGIAGPb3D2iHyuMMhQoswlidyLqyREb6as3CQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AmM9mRnczjsPbTAX7cGajXbIPa9+YpSYZ1G8+ByYJTiEuS4F2B494PNaATnjXlsgxJ67ncsT4iOZjk2y9u1BAw==
+edSignature: d8fYF8H5xyOCQkYyfost2526badOWPi09ddjpKVvDqW7sx0LOGkdLd9bcuMsrI4ViHeqvE9R3cd9FSawCWKBBg==
 length: 1125
 -->
