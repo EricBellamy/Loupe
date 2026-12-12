@@ -1,4 +1,10 @@
 {
+  "10": {
+    "app_cdhash": "83a304cafc0f896925855e7ba03a1d5601b04f00",
+    "archive_sha256": "4ae455d510722209b11c5f71d094e93086183a5cfdc7625cc97a22b6eb401eab",
+    "source_commit": "8e385922282069e4ce589f5337de40ddf13140cd",
+    "version": "1.5.1"
+  },
   "2": {
     "app_cdhash": "68139c7de5b3360b321eaf3a96a3a825f44a4c03",
     "archive_sha256": "eafc86d28d315631d6ca9732b59fd87b21361a9c62651d356858956e544ebb9b",
